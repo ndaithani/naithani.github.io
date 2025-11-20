@@ -1,0 +1,72 @@
+@charset "utf-8";
+
+* {
+	font-family: "Arvo", serif;
+}
+
+h1, h2, h3, h4, h5, h6, nav * {
+    font-family: "Krona One", sans-serif;
+    text-transform: uppercase;
+}
+.navbar.position-sticky.navbar-expand-lg.navbar-light.bg-light.row.mb-2 .navbar-brand {
+}
+
+body {
+    background-color: #FFEDD0;
+}
+
+body * {
+	color: #1B0C05;
+}
+
+.orange, nav *, H2 {
+	color: #C34E04 !important;
+}
+.card {
+    border-radius: 0em 0em 1em 1em !important;
+    border: solid #1B0C05 2px !important;
+    background-color: rgba(255,255,255,0.40);
+}
+
+.yellow, H3 {
+	color: #C68F3F;
+}
+
+.brown, a:hover {
+	color: #512F1B ;
+}
+
+nav a:hover, .active a {
+	color: #512F1B !important;
+	text-decoration: none;
+}
+
+nav a:hover {
+	font-style: italic;
+}
+
+.active a {
+	font-weight: bold;
+}
+
+.btn {
+    font-family: Krona One, sans-serif;
+    border: 1px solid #1B0C05;
+    text-transform: uppercase;
+}
+.btn:hover {
+	background-color: #1B0C05;
+	color: #FFEDD0;
+}
+.aatimespan {
+	font-style: italic;
+	margin-left: 20px;
+}
+
+.aatimespan::before {
+	content: "(";
+}
+
+.aatimespan::after {
+	content: ")";
+}
